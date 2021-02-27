@@ -122,7 +122,7 @@ class ControllerTest {
         this.mvcJsonMock = MvcJsonMockBuilder.standaloneSetup(controller).build();
     }
 
-    @TestEndPoint(name = "element-not-found-empty-body")
+    @TestEndPoint(name = "elements-not-found-empty-body")
     void getElements_ElementsNotFound_EmptyBody() throws ApiException {
 
         when(this.serviceMock.getElements()).thenReturn(Collections.emptySet());
